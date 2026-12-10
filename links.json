@@ -1,0 +1,162 @@
+{
+  "01": {
+    "es-CO": {
+      "title": "La Oferta Irresistible y la Ecuación de Valor",
+      "page": "es-CO/ep01/",
+      "audio": "es-CO/ep01/ep01-es-CO.mp3",
+      "transcript": "es-CO/ep01/ep01-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep01/ep01-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep01/ep01-es-CO-summary.png",
+      "cover": "es-CO/ep01/ep01-es-CO-cover.png"
+    },
+    "pt-BR": {
+      "title": "A Oferta Irresistível e a Equação de Valor",
+      "page": "pt-BR/ep01/",
+      "audio": "pt-BR/ep01/ep01-pt-BR.mp3",
+      "transcript": "pt-BR/ep01/ep01-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep01/ep01-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep01/ep01-pt-BR-summary.png",
+      "cover": "pt-BR/ep01/ep01-pt-BR-cover.png"
+    },
+    "en": {
+      "title": "A Better Offer and the Value Equation",
+      "page": "en/ep01/",
+      "audio": "en/ep01/ep01-en.mp3",
+      "transcript": "en/ep01/ep01-en-transcript.pdf",
+      "summary_pdf": "en/ep01/ep01-en-summary.pdf",
+      "summary_png": "en/ep01/ep01-en-summary.png",
+      "cover": "en/ep01/ep01-en-cover.png"
+    }
+  },
+  "02": {
+    "es-CO": {
+      "title": "Cómo construir la oferta, paso a paso",
+      "page": "es-CO/ep02/",
+      "audio": "es-CO/ep02/ep02-es-CO.mp3",
+      "transcript": "es-CO/ep02/ep02-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep02/ep02-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep02/ep02-es-CO-summary.png",
+      "cover": "es-CO/ep02/ep02-es-CO-cover.png"
+    },
+    "pt-BR": {
+      "title": "Como construir a oferta, passo a passo",
+      "page": "pt-BR/ep02/",
+      "audio": "pt-BR/ep02/ep02-pt-BR.mp3",
+      "transcript": "pt-BR/ep02/ep02-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep02/ep02-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep02/ep02-pt-BR-summary.png",
+      "cover": "pt-BR/ep02/ep02-pt-BR-cover.png"
+    },
+    "en": {
+      "title": "Building the Offer, Step by Step",
+      "page": "en/ep02/",
+      "audio": "en/ep02/ep02-en.mp3",
+      "transcript": "en/ep02/ep02-en-transcript.pdf",
+      "summary_pdf": "en/ep02/ep02-en-summary.pdf",
+      "summary_png": "en/ep02/ep02-en-summary.png",
+      "cover": "en/ep02/ep02-en-cover.png"
+    }
+  },
+  "03": {
+    "es-CO": {
+      "title": "Precio justo, promesas honestas y plazos reales",
+      "page": "es-CO/ep03/",
+      "audio": "es-CO/ep03/ep03-es-CO.mp3",
+      "transcript": "es-CO/ep03/ep03-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep03/ep03-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep03/ep03-es-CO-summary.png",
+      "cover": "es-CO/ep03/ep03-es-CO-cover.png"
+    },
+    "pt-BR": {
+      "title": "Preço justo, promessas honestas e prazos de verdade",
+      "page": "pt-BR/ep03/",
+      "transcript": "pt-BR/ep03/ep03-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep03/ep03-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep03/ep03-pt-BR-summary.png",
+      "cover": "pt-BR/ep03/ep03-pt-BR-cover.png"
+    },
+    "en": {
+      "title": "Fair Price, Honest Promises, Real Deadlines",
+      "page": "en/ep03/",
+      "transcript": "en/ep03/ep03-en-transcript.pdf",
+      "summary_pdf": "en/ep03/ep03-en-summary.pdf",
+      "summary_png": "en/ep03/ep03-en-summary.png",
+      "cover": "en/ep03/ep03-en-cover.png"
+    }
+  },
+  "04": {
+    "es-CO": {
+      "title": "Sus primeros cinco clientes, entre la gente que lo conoce",
+      "page": "es-CO/ep04/",
+      "transcript": "es-CO/ep04/ep04-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep04/ep04-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep04/ep04-es-CO-summary.png",
+      "cover": "es-CO/ep04/ep04-es-CO-cover.png"
+    },
+    "pt-BR": {
+      "title": "Os seus primeiros cinco clientes, entre quem já conhece você",
+      "page": "pt-BR/ep04/",
+      "transcript": "pt-BR/ep04/ep04-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep04/ep04-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep04/ep04-pt-BR-summary.png",
+      "cover": "pt-BR/ep04/ep04-pt-BR-cover.png"
+    },
+    "en": {
+      "title": "Your First Five Customers from People You Know",
+      "page": "en/ep04/",
+      "transcript": "en/ep04/ep04-en-transcript.pdf",
+      "summary_pdf": "en/ep04/ep04-en-summary.pdf",
+      "summary_png": "en/ep04/ep04-en-summary.png",
+      "cover": "en/ep04/ep04-en-cover.png"
+    }
+  },
+  "05": {
+    "es-CO": {
+      "title": "La conversación que encuentra el problema real",
+      "page": "es-CO/ep05/",
+      "transcript": "es-CO/ep05/ep05-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep05/ep05-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep05/ep05-es-CO-summary.png",
+      "cover": "es-CO/ep05/ep05-es-CO-cover.png"
+    },
+    "pt-BR": {
+      "title": "A conversa que encontra o problema de verdade",
+      "page": "pt-BR/ep05/",
+      "transcript": "pt-BR/ep05/ep05-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep05/ep05-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep05/ep05-pt-BR-summary.png",
+      "cover": "pt-BR/ep05/ep05-pt-BR-cover.png"
+    },
+    "en": {
+      "title": "The Conversation That Finds the Real Problem",
+      "page": "en/ep05/",
+      "transcript": "en/ep05/ep05-en-transcript.pdf",
+      "summary_pdf": "en/ep05/ep05-en-summary.pdf",
+      "summary_png": "en/ep05/ep05-en-summary.png",
+      "cover": "en/ep05/ep05-en-cover.png"
+    }
+  },
+  "08": {
+    "es-CO": {
+      "title": "Publicar ayuda gratis que la gente quiere",
+      "page": "es-CO/ep08/",
+      "transcript": "es-CO/ep08/ep08-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep08/ep08-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep08/ep08-es-CO-summary.png"
+    },
+    "pt-BR": {
+      "title": "Postar ajuda grátis que as pessoas querem",
+      "page": "pt-BR/ep08/",
+      "transcript": "pt-BR/ep08/ep08-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep08/ep08-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep08/ep08-pt-BR-summary.png"
+    },
+    "en": {
+      "title": "Posting Free Help People Want",
+      "page": "en/ep08/",
+      "transcript": "en/ep08/ep08-en-transcript.pdf",
+      "summary_pdf": "en/ep08/ep08-en-summary.pdf",
+      "summary_png": "en/ep08/ep08-en-summary.png"
+    }
+  }
+}

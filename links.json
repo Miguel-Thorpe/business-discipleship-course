@@ -1,139 +1,2064 @@
 {
   "01": {
     "es-CO": {
+      "id": "ep01-es-CO",
+      "episode": 1,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "La Oferta Irresistible y la Ecuación de Valor",
+      "goal": "Entender por qué una mejor oferta ayuda más que más publicidad. Escoger gente que ya quiere comprar. Medir su oferta con cuatro partes sencillas.",
+      "scripture": [
+        "Colosenses 3:23",
+        "Marcos 12:31",
+        "Mateo 6:24",
+        "Mateo 13:23",
+        "Lucas 14:28",
+        "Proverbios 11:1"
+      ],
+      "actions": [
+        {
+          "title": "Pruebe su mercado",
+          "detail": "Escriba una línea para cada prueba: dolor fuerte, plata para pagar, fáciles de encontrar y creciendo."
+        },
+        {
+          "title": "Escriba el sueño de su cliente",
+          "detail": "Una frase con las palabras de su cliente. Después califique su oferta de 1 a 10 en el sueño, la confianza, la rapidez y la facilidad."
+        },
+        {
+          "title": "Arregle la parte más débil",
+          "detail": "Esta semana agregue una prueba, dé una probadita o quite un paso. Mande la nueva oferta por WhatsApp a tres personas de confianza y pregúnteles: \"¿Se entiende?\""
+        }
+      ],
+      "audio_seconds": 909,
+      "lesson_text_chars": 12995,
       "page": "es-CO/ep01/",
       "audio": "es-CO/ep01/ep01-es-CO.mp3",
       "transcript": "es-CO/ep01/ep01-es-CO-transcript.pdf",
       "summary_pdf": "es-CO/ep01/ep01-es-CO-summary.pdf",
       "summary_png": "es-CO/ep01/ep01-es-CO-summary.png",
-      "cover": "es-CO/ep01/ep01-es-CO-cover.png"
+      "cover": "es-CO/ep01/ep01-es-CO-cover.png",
+      "lesson_text": "es-CO/ep01/lesson.txt"
     },
     "pt-BR": {
+      "id": "ep01-pt-BR",
+      "episode": 1,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "A Oferta Irresistível e a Equação de Valor",
+      "goal": "Entender por que uma oferta melhor ajuda mais do que mais propaganda. Escolher gente que já quer comprar. Medir a sua oferta com quatro partes simples.",
+      "scripture": [
+        "Colossenses 3:23",
+        "Marcos 12:31",
+        "Mateus 6:24",
+        "Mateus 13:23",
+        "Lucas 14:28",
+        "Provérbios 11:1"
+      ],
+      "actions": [
+        {
+          "title": "Teste o seu mercado",
+          "detail": "Escreva uma linha para cada teste: dor forte, dinheiro para pagar, fáceis de encontrar e crescendo."
+        },
+        {
+          "title": "Escreva o sonho do seu cliente",
+          "detail": "Uma frase com as palavras do seu cliente. Depois dê à sua oferta uma nota de 1 a 10 no sonho, na confiança, na rapidez e na facilidade."
+        },
+        {
+          "title": "Arrume a parte mais fraca",
+          "detail": "Nesta semana, acrescente uma prova, deixe provar ou tire um passo. Mande a nova oferta pelo WhatsApp para três pessoas de confiança e pergunte: \"Dá para entender?\""
+        }
+      ],
+      "audio_seconds": 966,
+      "lesson_text_chars": 12307,
       "page": "pt-BR/ep01/",
       "audio": "pt-BR/ep01/ep01-pt-BR.mp3",
       "transcript": "pt-BR/ep01/ep01-pt-BR-transcript.pdf",
       "summary_pdf": "pt-BR/ep01/ep01-pt-BR-summary.pdf",
       "summary_png": "pt-BR/ep01/ep01-pt-BR-summary.png",
-      "cover": "pt-BR/ep01/ep01-pt-BR-cover.png"
+      "cover": "pt-BR/ep01/ep01-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep01/lesson.txt"
     },
     "en": {
+      "id": "ep01-en",
+      "episode": 1,
+      "module": 1,
+      "module_name": "Offers",
       "title": "A Better Offer and the Value Equation",
+      "goal": "See why a better offer beats louder ads. Pick buyers who already want what you sell. Check your offer with four simple parts.",
+      "scripture": [
+        "Colossians 3:23",
+        "Mark 12:31",
+        "Matthew 6:24",
+        "Matthew 13:23",
+        "Luke 14:28",
+        "Proverbs 11:1"
+      ],
+      "actions": [
+        {
+          "title": "Test your market",
+          "detail": "Write one line each on pain, money to pay, easy to find, and growing."
+        },
+        {
+          "title": "Write and score the dream",
+          "detail": "Write one sentence in your customer's words. Then score your offer from 1 to 10 on dream, trust, speed, and ease."
+        },
+        {
+          "title": "Fix the weakest part",
+          "detail": "This week, add one proof, give one early win, or remove one step. Send the new offer by WhatsApp to three people you trust. Ask, \"Is this clear?\""
+        }
+      ],
+      "audio_seconds": 822,
+      "lesson_text_chars": 12194,
       "page": "en/ep01/",
       "audio": "en/ep01/ep01-en.mp3",
       "transcript": "en/ep01/ep01-en-transcript.pdf",
       "summary_pdf": "en/ep01/ep01-en-summary.pdf",
       "summary_png": "en/ep01/ep01-en-summary.png",
-      "cover": "en/ep01/ep01-en-cover.png"
+      "cover": "en/ep01/ep01-en-cover.png",
+      "lesson_text": "en/ep01/lesson.txt"
     }
   },
   "02": {
     "es-CO": {
+      "id": "ep02-es-CO",
+      "episode": 2,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "Cómo construir la oferta, paso a paso",
+      "goal": "Convertir los problemas de su cliente en una oferta clara, en cinco pasos, y ponerle un nombre sencillo.",
+      "scripture": [
+        "Nehemías 2:13",
+        "Proverbios 24:3-4",
+        "Habacuc 2:2"
+      ],
+      "actions": [
+        {
+          "title": "El sueño y los problemas",
+          "detail": "Escriba el sueño en una frase. Después haga una lista de por lo menos diez problemas, en orden: antes, durante y después."
+        },
+        {
+          "title": "Soluciones y entrega",
+          "detail": "Convierta cada problema en una solución. Escriba dos maneras de entregar cada una."
+        },
+        {
+          "title": "Escoja, junte y ponga nombre",
+          "detail": "Quédese con las mejores piezas, póngale nombre a cada una y escriba un nombre claro para la oferta. Mándela por WhatsApp a tres personas de confianza y pregúnteles: \"¿Usted querría esto?\""
+        }
+      ],
+      "audio_seconds": 829,
+      "lesson_text_chars": 11749,
       "page": "es-CO/ep02/",
       "audio": "es-CO/ep02/ep02-es-CO.mp3",
       "transcript": "es-CO/ep02/ep02-es-CO-transcript.pdf",
       "summary_pdf": "es-CO/ep02/ep02-es-CO-summary.pdf",
       "summary_png": "es-CO/ep02/ep02-es-CO-summary.png",
-      "cover": "es-CO/ep02/ep02-es-CO-cover.png"
+      "cover": "es-CO/ep02/ep02-es-CO-cover.png",
+      "lesson_text": "es-CO/ep02/lesson.txt"
     },
     "pt-BR": {
+      "id": "ep02-pt-BR",
+      "episode": 2,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "Como construir a oferta, passo a passo",
+      "goal": "Transformar os problemas do seu cliente numa oferta clara, em cinco passos, e dar a ela um nome simples.",
+      "scripture": [
+        "Neemias 2:13",
+        "Provérbios 24:3-4",
+        "Habacuque 2:2"
+      ],
+      "actions": [
+        {
+          "title": "O sonho e os problemas",
+          "detail": "Escreva o sonho em uma frase. Depois liste pelo menos dez problemas, em ordem: antes, durante e depois."
+        },
+        {
+          "title": "Soluções e entrega",
+          "detail": "Transforme cada problema em uma solução. Escreva dois jeitos de entregar cada uma."
+        },
+        {
+          "title": "Escolha, junte e dê nome",
+          "detail": "Fique com as melhores peças, dê um nome a cada uma e escreva um nome claro para a oferta. Mande pelo WhatsApp para três pessoas de confiança e pergunte: \"Você ia querer isso?\""
+        }
+      ],
+      "audio_seconds": 888,
+      "lesson_text_chars": 11047,
       "page": "pt-BR/ep02/",
       "audio": "pt-BR/ep02/ep02-pt-BR.mp3",
       "transcript": "pt-BR/ep02/ep02-pt-BR-transcript.pdf",
       "summary_pdf": "pt-BR/ep02/ep02-pt-BR-summary.pdf",
       "summary_png": "pt-BR/ep02/ep02-pt-BR-summary.png",
-      "cover": "pt-BR/ep02/ep02-pt-BR-cover.png"
+      "cover": "pt-BR/ep02/ep02-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep02/lesson.txt"
     },
     "en": {
+      "id": "ep02-en",
+      "episode": 2,
+      "module": 1,
+      "module_name": "Offers",
       "title": "Building the Offer, Step by Step",
+      "goal": "Turn your customer's problems into a clear offer, in five steps, and give it a plain name.",
+      "scripture": [
+        "Nehemiah 2:13",
+        "Proverbs 24:3-4",
+        "Habakkuk 2:2"
+      ],
+      "actions": [
+        {
+          "title": "Dream and problems",
+          "detail": "Write the dream in one sentence. Then list at least ten problems in order: before, during, and after."
+        },
+        {
+          "title": "Answers and delivery",
+          "detail": "Turn each problem into an answer. Write two ways to deliver each one."
+        },
+        {
+          "title": "Keep, stack, and name",
+          "detail": "Keep the best pieces, name each one, and write a clear name for the offer. Send it by WhatsApp to three people you trust. Ask, \"Would you want this?\""
+        }
+      ],
+      "audio_seconds": 719,
+      "lesson_text_chars": 10917,
       "page": "en/ep02/",
       "audio": "en/ep02/ep02-en.mp3",
       "transcript": "en/ep02/ep02-en-transcript.pdf",
       "summary_pdf": "en/ep02/ep02-en-summary.pdf",
       "summary_png": "en/ep02/ep02-en-summary.png",
-      "cover": "en/ep02/ep02-en-cover.png"
+      "cover": "en/ep02/ep02-en-cover.png",
+      "lesson_text": "en/ep02/lesson.txt"
     }
   },
   "03": {
     "es-CO": {
+      "id": "ep03-es-CO",
+      "episode": 3,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "Precio justo, promesas honestas y plazos reales",
+      "goal": "Poner un precio justo con valor real, quitarle el riesgo al comprador con una promesa honesta y dar una razón verdadera para decidir ahora.",
+      "scripture": [
+        "2 Samuel 24:24",
+        "Eclesiastés 5:5",
+        "Mateo 5:37"
+      ],
+      "actions": [
+        {
+          "title": "Compare valor y precio",
+          "detail": "Escriba lo que recibe su cliente al lado de lo que paga. Si lo que recibe no vale claramente más, agregue valor antes de cambiar el precio."
+        },
+        {
+          "title": "Escriba una promesa",
+          "detail": "Si usted no recibe este resultado en este tiempo, yo haré esto. Revise que la puede cumplir, aunque tenga una mala semana."
+        },
+        {
+          "title": "Agregue un límite o un plazo verdadero",
+          "detail": "Cuántos pedidos puede recibir de verdad cada semana, o un pequeño extra que se acaba en una fecha real. Mande la oferta por WhatsApp a tres personas de confianza."
+        }
+      ],
+      "audio_seconds": 803,
+      "lesson_text_chars": 11429,
       "page": "es-CO/ep03/",
       "audio": "es-CO/ep03/ep03-es-CO.mp3",
       "transcript": "es-CO/ep03/ep03-es-CO-transcript.pdf",
       "summary_pdf": "es-CO/ep03/ep03-es-CO-summary.pdf",
       "summary_png": "es-CO/ep03/ep03-es-CO-summary.png",
-      "cover": "es-CO/ep03/ep03-es-CO-cover.png"
+      "cover": "es-CO/ep03/ep03-es-CO-cover.png",
+      "lesson_text": "es-CO/ep03/lesson.txt"
     },
     "pt-BR": {
+      "id": "ep03-pt-BR",
+      "episode": 3,
+      "module": 1,
+      "module_name": "Ofertas",
       "title": "Preço justo, promessas honestas e prazos de verdade",
+      "goal": "Cobrar um preço justo com valor real, tirar o risco do comprador com uma promessa honesta e dar um motivo verdadeiro para decidir agora.",
+      "scripture": [
+        "2 Samuel 24:24",
+        "Eclesiastes 5:5",
+        "Mateus 5:37"
+      ],
+      "actions": [
+        {
+          "title": "Compare valor e preço",
+          "detail": "Escreva o que o cliente recebe ao lado do que ele paga. Se o que ele recebe não vale claramente mais, acrescente valor antes de mudar o preço."
+        },
+        {
+          "title": "Escreva uma promessa",
+          "detail": "Se você não tiver este resultado neste prazo, eu vou fazer isto. Confira se você consegue cumprir, mesmo numa semana ruim."
+        },
+        {
+          "title": "Coloque um limite ou prazo verdadeiro",
+          "detail": "Quantas encomendas você consegue mesmo pegar por semana, ou um pequeno extra que acaba numa data real. Mande a oferta pelo WhatsApp para três pessoas de confiança."
+        }
+      ],
+      "audio_seconds": 883,
+      "lesson_text_chars": 11144,
       "page": "pt-BR/ep03/",
+      "audio": "pt-BR/ep03/ep03-pt-BR.mp3",
       "transcript": "pt-BR/ep03/ep03-pt-BR-transcript.pdf",
       "summary_pdf": "pt-BR/ep03/ep03-pt-BR-summary.pdf",
       "summary_png": "pt-BR/ep03/ep03-pt-BR-summary.png",
-      "cover": "pt-BR/ep03/ep03-pt-BR-cover.png"
+      "cover": "pt-BR/ep03/ep03-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep03/lesson.txt"
     },
     "en": {
+      "id": "ep03-en",
+      "episode": 3,
+      "module": 1,
+      "module_name": "Offers",
       "title": "Fair Price, Honest Promises, Real Deadlines",
+      "goal": "Set a fair price backed by real value, take the risk off the buyer with an honest promise, and give a true reason to decide now.",
+      "scripture": [
+        "2 Samuel 24:24",
+        "Ecclesiastes 5:5",
+        "Matthew 5:37"
+      ],
+      "actions": [
+        {
+          "title": "Compare value and price",
+          "detail": "Write what your customer gets next to what they pay. If what they get is not clearly worth more, add value before you change the price."
+        },
+        {
+          "title": "Write one promise",
+          "detail": "If you do not get this result by this time, I will do this. Check that you can keep it, even on a bad week."
+        },
+        {
+          "title": "Add one true limit or deadline",
+          "detail": "How many orders you can really take each week, or a small extra that ends on a real date. Send the offer by WhatsApp to three people you trust."
+        }
+      ],
+      "audio_seconds": 697,
+      "lesson_text_chars": 10611,
       "page": "en/ep03/",
+      "audio": "en/ep03/ep03-en.mp3",
       "transcript": "en/ep03/ep03-en-transcript.pdf",
       "summary_pdf": "en/ep03/ep03-en-summary.pdf",
       "summary_png": "en/ep03/ep03-en-summary.png",
-      "cover": "en/ep03/ep03-en-cover.png"
+      "cover": "en/ep03/ep03-en-cover.png",
+      "lesson_text": "en/ep03/lesson.txt"
     }
   },
   "04": {
     "es-CO": {
+      "id": "ep04-es-CO",
+      "episode": 4,
+      "module": 2,
+      "module_name": "Primeros clientes y conversaciones",
       "title": "Sus primeros cinco clientes, entre la gente que lo conoce",
+      "goal": "Encontrar sus primeros clientes hablando uno a uno, con amabilidad, con gente que ya lo conoce.",
+      "scripture": [
+        "Eclesiastés 11:6",
+        "Juan 1:46",
+        "Mateo 7:12"
+      ],
+      "actions": [
+        {
+          "title": "Cuente su lista",
+          "detail": "Sume contactos del celular, grupos de WhatsApp, iglesia y vecinos. Anote el total y encierre el lugar donde tiene más gente."
+        },
+        {
+          "title": "Escriba su mensaje",
+          "detail": "Un mensaje de \"¿conoce a alguien?\": para quién es, qué recibe y qué tan fácil es. Ofrezca cinco cupos gratis y pida una opinión honesta."
+        },
+        {
+          "title": "Veinte saludos por día, diez días",
+          "detail": "Use repita, elogie, pregunte cuando le contesten. Lleve tres cuentas en papel: respuestas, sí a lo gratis y clientes que pagan."
+        }
+      ],
+      "audio_seconds": 872,
+      "lesson_text_chars": 11918,
       "page": "es-CO/ep04/",
+      "audio": "es-CO/ep04/ep04-es-CO.mp3",
       "transcript": "es-CO/ep04/ep04-es-CO-transcript.pdf",
       "summary_pdf": "es-CO/ep04/ep04-es-CO-summary.pdf",
       "summary_png": "es-CO/ep04/ep04-es-CO-summary.png",
-      "cover": "es-CO/ep04/ep04-es-CO-cover.png"
+      "cover": "es-CO/ep04/ep04-es-CO-cover.png",
+      "lesson_text": "es-CO/ep04/lesson.txt"
     },
     "pt-BR": {
+      "id": "ep04-pt-BR",
+      "episode": 4,
+      "module": 2,
+      "module_name": "Primeiros clientes e conversas",
       "title": "Os seus primeiros cinco clientes, entre quem já conhece você",
+      "goal": "Achar os seus primeiros clientes conversando de um para um, com gentileza, com gente que já conhece você.",
+      "scripture": [
+        "Eclesiastes 11:6",
+        "João 1:46",
+        "Mateus 7:12"
+      ],
+      "actions": [
+        {
+          "title": "Conte a sua lista",
+          "detail": "Some contatos do celular, grupos de WhatsApp, igreja e vizinhos. Anote o total e faça um círculo no lugar com mais gente."
+        },
+        {
+          "title": "Escreva a sua mensagem",
+          "detail": "Uma mensagem de \"você conhece alguém?\": para quem é, o que a pessoa recebe e como é fácil. Ofereça cinco vagas de graça e peça uma opinião sincera."
+        },
+        {
+          "title": "Vinte mensagens por dia, dez dias",
+          "detail": "Use repita, elogie, pergunte quando responderem. Marque três contas no papel: respostas, sins ao grátis e clientes que pagam."
+        }
+      ],
+      "audio_seconds": 963,
+      "lesson_text_chars": 11670,
       "page": "pt-BR/ep04/",
+      "audio": "pt-BR/ep04/ep04-pt-BR.mp3",
       "transcript": "pt-BR/ep04/ep04-pt-BR-transcript.pdf",
       "summary_pdf": "pt-BR/ep04/ep04-pt-BR-summary.pdf",
       "summary_png": "pt-BR/ep04/ep04-pt-BR-summary.png",
-      "cover": "pt-BR/ep04/ep04-pt-BR-cover.png"
+      "cover": "pt-BR/ep04/ep04-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep04/lesson.txt"
     },
     "en": {
+      "id": "ep04-en",
+      "episode": 4,
+      "module": 2,
+      "module_name": "First customers and conversations",
       "title": "Your First Five Customers from People You Know",
+      "goal": "Find your first customers through kind, one to one talks with people who already know you.",
+      "scripture": [
+        "Ecclesiastes 11:6",
+        "John 1:46",
+        "Matthew 7:12"
+      ],
+      "actions": [
+        {
+          "title": "Count your list",
+          "detail": "Add up phone contacts, WhatsApp groups, church, and neighbors. Write the total and circle the place with the most people."
+        },
+        {
+          "title": "Write your message",
+          "detail": "A \"do you know anyone\" message: who it is for, what they get, how easy it is. Offer five free spots and ask for honest feedback."
+        },
+        {
+          "title": "Twenty hellos a day for ten days",
+          "detail": "Use repeat, praise, ask when people answer. Keep three counts on paper: replies, free yeses, and paying customers."
+        }
+      ],
+      "audio_seconds": 718,
+      "lesson_text_chars": 10991,
       "page": "en/ep04/",
+      "audio": "en/ep04/ep04-en.mp3",
       "transcript": "en/ep04/ep04-en-transcript.pdf",
       "summary_pdf": "en/ep04/ep04-en-summary.pdf",
       "summary_png": "en/ep04/ep04-en-summary.png",
-      "cover": "en/ep04/ep04-en-cover.png"
+      "cover": "en/ep04/ep04-en-cover.png",
+      "lesson_text": "en/ep04/lesson.txt"
     }
   },
   "05": {
     "es-CO": {
+      "id": "ep05-es-CO",
+      "episode": 5,
+      "module": 2,
+      "module_name": "Primeros clientes y conversaciones",
       "title": "La conversación que encuentra el problema real",
+      "goal": "Escuchar primero. Ayudar a la otra persona a decir su problema real con sus palabras, y después hacer de su oferta una respuesta.",
+      "scripture": [
+        "Proverbios 20:5",
+        "Marcos 10:51",
+        "Santiago 1:19"
+      ],
+      "actions": [
+        {
+          "title": "Escriba sus preguntas",
+          "detail": "Versiones cortas de: ¿Dónde está ahora? ¿Dónde quiere estar? ¿Qué se lo impide? ¿Por qué?"
+        },
+        {
+          "title": "Haga una lista de nombres",
+          "detail": "Escriba cómo describen sus clientes sus problemas y póngale a cada uno un nombre corto. Use de tres a cinco nombres. Tenga la hoja al lado del celular."
+        },
+        {
+          "title": "Practique dos veces",
+          "detail": "Haga la conversación completa con dos personas reales esta semana y termine con un resumen final. Cuente sus \"cuénteme más\"."
+        }
+      ],
+      "audio_seconds": 867,
+      "lesson_text_chars": 11823,
       "page": "es-CO/ep05/",
+      "audio": "es-CO/ep05/ep05-es-CO.mp3",
       "transcript": "es-CO/ep05/ep05-es-CO-transcript.pdf",
       "summary_pdf": "es-CO/ep05/ep05-es-CO-summary.pdf",
       "summary_png": "es-CO/ep05/ep05-es-CO-summary.png",
-      "cover": "es-CO/ep05/ep05-es-CO-cover.png"
+      "cover": "es-CO/ep05/ep05-es-CO-cover.png",
+      "lesson_text": "es-CO/ep05/lesson.txt"
     },
     "pt-BR": {
+      "id": "ep05-pt-BR",
+      "episode": 5,
+      "module": 2,
+      "module_name": "Primeiros clientes e conversas",
       "title": "A conversa que encontra o problema de verdade",
+      "goal": "Escutar primeiro. Ajudar a outra pessoa a dizer o problema de verdade com as próprias palavras, e depois fazer da sua oferta uma resposta.",
+      "scripture": [
+        "Provérbios 20:5",
+        "Marcos 10:51",
+        "Tiago 1:19"
+      ],
+      "actions": [
+        {
+          "title": "Escreva as suas perguntas",
+          "detail": "Versões curtas de: Onde você está agora? Aonde quer chegar? O que impede você? Por quê?"
+        },
+        {
+          "title": "Faça uma lista de nomes",
+          "detail": "Escreva como os clientes descrevem os problemas e dê a cada um um nome curto. Use de três a cinco nomes. Deixe a folha do lado do celular."
+        },
+        {
+          "title": "Pratique duas vezes",
+          "detail": "Faça a conversa completa com duas pessoas de verdade nesta semana e termine com um resumo final. Conte os seus \"me conta mais\"."
+        }
+      ],
+      "audio_seconds": 961,
+      "lesson_text_chars": 11613,
       "page": "pt-BR/ep05/",
+      "audio": "pt-BR/ep05/ep05-pt-BR.mp3",
       "transcript": "pt-BR/ep05/ep05-pt-BR-transcript.pdf",
       "summary_pdf": "pt-BR/ep05/ep05-pt-BR-summary.pdf",
       "summary_png": "pt-BR/ep05/ep05-pt-BR-summary.png",
-      "cover": "pt-BR/ep05/ep05-pt-BR-cover.png"
+      "cover": "pt-BR/ep05/ep05-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep05/lesson.txt"
     },
     "en": {
+      "id": "ep05-en",
+      "episode": 5,
+      "module": 2,
+      "module_name": "First customers and conversations",
       "title": "The Conversation That Finds the Real Problem",
+      "goal": "Listen first. Help the other person say their real problem in their own words, then make your offer an answer to it.",
+      "scripture": [
+        "Proverbs 20:5",
+        "Mark 10:51",
+        "James 1:19"
+      ],
+      "actions": [
+        {
+          "title": "Write your questions",
+          "detail": "Short versions of: Where are you now? Where do you want to be? What stops you? Why?"
+        },
+        {
+          "title": "Make a list of names",
+          "detail": "Write how customers describe their problems and give each a short name. Use three to five names. Keep the paper by your phone."
+        },
+        {
+          "title": "Practice twice",
+          "detail": "Try the whole conversation with two real people this week, ending with a final recap. Count your \"tell me more\"s."
+        }
+      ],
+      "audio_seconds": 716,
+      "lesson_text_chars": 10896,
       "page": "en/ep05/",
+      "audio": "en/ep05/ep05-en.mp3",
       "transcript": "en/ep05/ep05-en-transcript.pdf",
       "summary_pdf": "en/ep05/ep05-en-summary.pdf",
       "summary_png": "en/ep05/ep05-en-summary.png",
-      "cover": "en/ep05/ep05-en-cover.png"
+      "cover": "en/ep05/ep05-en-cover.png",
+      "lesson_text": "en/ep05/lesson.txt"
+    }
+  },
+  "06": {
+    "es-CO": {
+      "id": "ep06-es-CO",
+      "episode": 6,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Clientes potenciales y los cuatro caminos",
+      "goal": "Saber qué es un cliente potencial. Conocer los únicos cuatro caminos para que lo encuentren. Hacer crecer el que escoja con más, mejor y nuevo.",
+      "scripture": [
+        "Hechos 17:17",
+        "Gálatas 6:9",
+        "Mateo 9:37"
+      ],
+      "actions": [
+        {
+          "title": "Defina un cliente interesado",
+          "detail": "Escriba una frase: ¿qué hace una persona interesada en su negocio?"
+        },
+        {
+          "title": "Escoja un camino y hágalo a diario",
+          "detail": "Escoja uno de los cuatro caminos según su tiempo y su plata. Haga su acción principal por lo menos veinte veces al día esta semana."
+        },
+        {
+          "title": "Busque dónde se va la gente",
+          "detail": "Dibuje el camino del desconocido al cliente. Cuente cada paso esta semana y encierre el paso donde se va más gente."
+        }
+      ],
+      "audio_seconds": 880,
+      "lesson_text_chars": 12003,
+      "page": "es-CO/ep06/",
+      "audio": "es-CO/ep06/ep06-es-CO.mp3",
+      "transcript": "es-CO/ep06/ep06-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep06/ep06-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep06/ep06-es-CO-summary.png",
+      "cover": "es-CO/ep06/ep06-es-CO-cover.png",
+      "lesson_text": "es-CO/ep06/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep06-pt-BR",
+      "episode": 6,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Clientes em potencial e os quatro caminhos",
+      "goal": "Saber o que é um cliente em potencial. Conhecer os únicos quatro caminhos para encontrarem você. Fazer crescer o caminho escolhido com mais, melhor e novo.",
+      "scripture": [
+        "Atos 17:17",
+        "Gálatas 6:9",
+        "Mateus 9:37"
+      ],
+      "actions": [
+        {
+          "title": "Defina um cliente interessado",
+          "detail": "Escreva uma frase: o que faz uma pessoa interessada no seu negócio?"
+        },
+        {
+          "title": "Escolha um caminho e faça todo dia",
+          "detail": "Escolha um dos quatro caminhos pelo seu tempo e dinheiro. Faça a sua ação principal pelo menos vinte vezes por dia nesta semana."
+        },
+        {
+          "title": "Ache onde mais gente desiste",
+          "detail": "Desenhe o caminho do desconhecido até o cliente. Conte cada passo nesta semana e circule onde mais gente desiste."
+        }
+      ],
+      "audio_seconds": 974,
+      "lesson_text_chars": 11826,
+      "page": "pt-BR/ep06/",
+      "audio": "pt-BR/ep06/ep06-pt-BR.mp3",
+      "transcript": "pt-BR/ep06/ep06-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep06/ep06-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep06/ep06-pt-BR-summary.png",
+      "cover": "pt-BR/ep06/ep06-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep06/lesson.txt"
+    },
+    "en": {
+      "id": "ep06-en",
+      "episode": 6,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Leads and the Four Ways to Be Found",
+      "goal": "Know what a lead is. Learn the only four ways people can find you. Grow the one you pick with more, better, and new.",
+      "scripture": [
+        "Acts 17:17",
+        "Galatians 6:9",
+        "Matthew 9:37"
+      ],
+      "actions": [
+        {
+          "title": "Name an interested lead",
+          "detail": "Write one sentence: what does an interested person do in your business?"
+        },
+        {
+          "title": "Pick one way and do it daily",
+          "detail": "Choose one of the four ways by your time and money. Do your main action at least twenty times a day this week."
+        },
+        {
+          "title": "Find the biggest drop",
+          "detail": "Draw the road from stranger to customer. Count each step this week and circle where the most people leave."
+        }
+      ],
+      "audio_seconds": 717,
+      "lesson_text_chars": 10679,
+      "page": "en/ep06/",
+      "audio": "en/ep06/ep06-en.mp3",
+      "transcript": "en/ep06/ep06-en-transcript.pdf",
+      "summary_pdf": "en/ep06/ep06-en-summary.pdf",
+      "summary_png": "en/ep06/ep06-en-summary.png",
+      "cover": "en/ep06/ep06-en-cover.png",
+      "lesson_text": "en/ep06/lesson.txt"
+    }
+  },
+  "07": {
+    "es-CO": {
+      "id": "ep07-es-CO",
+      "episode": 7,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Imanes de clientes: un regalo gratis que trae compradores",
+      "goal": "Hacer un regalo gratis que resuelve un problema pequeño, atrae a la gente correcta y deja su oferta como el siguiente paso fácil.",
+      "scripture": [
+        "Lucas 6:38",
+        "Colosenses 3:9"
+      ],
+      "actions": [
+        {
+          "title": "Busque el problema pequeño",
+          "detail": "Escriba un problema pequeño de sus compradores y el problema más grande que aparece cuando se arregla."
+        },
+        {
+          "title": "Escriba tres ideas de regalo",
+          "detail": "Una de cada clase: mostrar el problema, dar una probadita, dar el primer paso. Encierre la más útil."
+        },
+        {
+          "title": "Pruebe dos nombres",
+          "detail": "Pregúnteles a cinco personas o a un grupo de WhatsApp cuál nombre quieren. Después escriba su siguiente paso con una razón verdadera."
+        }
+      ],
+      "audio_seconds": 850,
+      "lesson_text_chars": 11892,
+      "page": "es-CO/ep07/",
+      "audio": "es-CO/ep07/ep07-es-CO.mp3",
+      "transcript": "es-CO/ep07/ep07-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep07/ep07-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep07/ep07-es-CO-summary.png",
+      "cover": "es-CO/ep07/ep07-es-CO-cover.png",
+      "lesson_text": "es-CO/ep07/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep07-pt-BR",
+      "episode": 7,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Iscas para clientes: um presente grátis que traz compradores",
+      "goal": "Fazer um presente grátis que resolve um problema pequeno, atrai as pessoas certas e deixa a sua oferta como o próximo passo fácil.",
+      "scripture": [
+        "Lucas 6:38",
+        "Colossenses 3:9"
+      ],
+      "actions": [
+        {
+          "title": "Ache o problema pequeno",
+          "detail": "Escreva um problema pequeno dos seus compradores e o problema maior que aparece quando ele se resolve."
+        },
+        {
+          "title": "Escreva três ideias de presente",
+          "detail": "Uma de cada tipo: mostrar o problema, deixar provar, dar o primeiro passo. Circule a mais útil."
+        },
+        {
+          "title": "Teste dois nomes",
+          "detail": "Pergunte a cinco pessoas ou a um grupo de WhatsApp qual nome elas querem. Depois escreva o seu próximo passo com um motivo verdadeiro."
+        }
+      ],
+      "audio_seconds": 929,
+      "lesson_text_chars": 11598,
+      "page": "pt-BR/ep07/",
+      "audio": "pt-BR/ep07/ep07-pt-BR.mp3",
+      "transcript": "pt-BR/ep07/ep07-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep07/ep07-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep07/ep07-pt-BR-summary.png",
+      "cover": "pt-BR/ep07/ep07-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep07/lesson.txt"
+    },
+    "en": {
+      "id": "ep07-en",
+      "episode": 7,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Lead Magnets: A Free Gift That Brings Buyers",
+      "goal": "Make a free gift that solves one small problem, attracts the right people, and makes your offer the easy next step.",
+      "scripture": [
+        "Luke 6:38",
+        "Colossians 3:9"
+      ],
+      "actions": [
+        {
+          "title": "Find the small problem",
+          "detail": "Write one small problem your buyers have, and the bigger problem that shows up after it is fixed."
+        },
+        {
+          "title": "Write three gift ideas",
+          "detail": "One of each kind: show the problem, give a taste, give the first step. Circle the most useful one."
+        },
+        {
+          "title": "Test two names",
+          "detail": "Ask five people or one WhatsApp group which name they want. Then write your next step with a true reason to act now."
+        }
+      ],
+      "audio_seconds": 718,
+      "lesson_text_chars": 10747,
+      "page": "en/ep07/",
+      "audio": "en/ep07/ep07-en.mp3",
+      "transcript": "en/ep07/ep07-en-transcript.pdf",
+      "summary_pdf": "en/ep07/ep07-en-summary.pdf",
+      "summary_png": "en/ep07/ep07-en-summary.png",
+      "cover": "en/ep07/ep07-en-cover.png",
+      "lesson_text": "en/ep07/lesson.txt"
+    }
+  },
+  "08": {
+    "es-CO": {
+      "id": "ep08-es-CO",
+      "episode": 8,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Publicar ayuda gratis que la gente quiere",
+      "goal": "Publicar cosas cortas, gratis y útiles. Hacer crecer un grupo de gente que lo conoce. Ofrecer sin volverse cansón.",
+      "scripture": [
+        "Mateo 10:8",
+        "2 Pedro 1:12",
+        "Zacarías 4:10"
+      ],
+      "actions": [
+        {
+          "title": "Diez temas, diez títulos",
+          "detail": "Escriba diez temas de su pasado, de esta semana y de hoy. Póngale a cada uno un título corto que sea nuevo, de aquí cerca, útil o un poco raro."
+        },
+        {
+          "title": "Dos semanas publicando",
+          "detail": "Publique una cosa corta y útil cada día. Use una lista, unos pasos o una historia, y cumpla lo que prometió el título."
+        },
+        {
+          "title": "Escoja cómo va a ofrecer",
+          "detail": "Una línea corta al final de una publicación, o una publicación de oferta después de muchas que ayudan. Escríbalo, y dé mucho más de lo que pide."
+        }
+      ],
+      "audio_seconds": 869,
+      "lesson_text_chars": 11798,
+      "page": "es-CO/ep08/",
+      "audio": "es-CO/ep08/ep08-es-CO.mp3",
+      "transcript": "es-CO/ep08/ep08-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep08/ep08-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep08/ep08-es-CO-summary.png",
+      "cover": "es-CO/ep08/ep08-es-CO-cover.png",
+      "lesson_text": "es-CO/ep08/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep08-pt-BR",
+      "episode": 8,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Postar ajuda grátis que as pessoas querem",
+      "goal": "Postar coisas curtas, grátis e úteis. Fazer crescer um grupo de pessoas que conhece você. Oferecer sem virar chato.",
+      "scripture": [
+        "Mateus 10:8",
+        "2 Pedro 1:12",
+        "Zacarias 4:10"
+      ],
+      "actions": [
+        {
+          "title": "Dez assuntos, dez títulos",
+          "detail": "Escreva dez assuntos do seu passado, desta semana e de hoje. Dê a cada um um título curto que seja novidade, daqui de perto, útil ou meio diferente."
+        },
+        {
+          "title": "Duas semanas de posts",
+          "detail": "Poste uma coisa curta e útil por dia. Use uma lista, passos ou uma história, e entregue o que o título prometeu."
+        },
+        {
+          "title": "Escolha como vai oferecer",
+          "detail": "Uma linha curta no fim de um post, ou um post de oferta depois de muitos que ajudam. Escreva isso, e dê muito mais do que pede."
+        }
+      ],
+      "audio_seconds": 955,
+      "lesson_text_chars": 11362,
+      "page": "pt-BR/ep08/",
+      "audio": "pt-BR/ep08/ep08-pt-BR.mp3",
+      "transcript": "pt-BR/ep08/ep08-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep08/ep08-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep08/ep08-pt-BR-summary.png",
+      "cover": "pt-BR/ep08/ep08-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep08/lesson.txt"
+    },
+    "en": {
+      "id": "ep08-en",
+      "episode": 8,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Posting Free Help People Want",
+      "goal": "Post short, free, helpful things. Grow a group of people who know you. Ask for the sale without becoming a pest.",
+      "scripture": [
+        "Matthew 10:8",
+        "2 Peter 1:12",
+        "Zechariah 4:10"
+      ],
+      "actions": [
+        {
+          "title": "Ten topics, ten titles",
+          "detail": "Write ten topics from your past, this week, and today. Give each a short title that is new, close to home, useful, or a little strange."
+        },
+        {
+          "title": "Two weeks of daily posts",
+          "detail": "Post one short, helpful thing a day. Use a list, steps, or a story, and give what the title promised."
+        },
+        {
+          "title": "Choose how you will ask",
+          "detail": "A short line at the end of a post, or one offer post after many helpful ones. Write it down, and give much more than you ask."
+        }
+      ],
+      "audio_seconds": 722,
+      "lesson_text_chars": 10848,
+      "page": "en/ep08/",
+      "audio": "en/ep08/ep08-en.mp3",
+      "transcript": "en/ep08/ep08-en-transcript.pdf",
+      "summary_pdf": "en/ep08/ep08-en-summary.pdf",
+      "summary_png": "en/ep08/ep08-en-summary.png",
+      "cover": "en/ep08/ep08-en-cover.png",
+      "lesson_text": "en/ep08/lesson.txt"
+    }
+  },
+  "09": {
+    "es-CO": {
+      "id": "ep09-es-CO",
+      "episode": 9,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Contactar a desconocidos con honestidad",
+      "goal": "Llegarle a gente que todavía no lo conoce, una persona a la vez, con honestidad. Armar una lista a mano, dar primero, volver con amabilidad y contar.",
+      "scripture": [
+        "Lucas 10:5",
+        "Colosenses 4:6",
+        "Proverbios 25:17"
+      ],
+      "actions": [
+        {
+          "title": "Cincuenta negocios en una hoja",
+          "detail": "Escriba exactamente a quién quiere llegar. Anote cincuenta negocios con su teléfono público, la mejor hora para visitar y una cosa verdadera que notó."
+        },
+        {
+          "title": "Escriba sus tres frases",
+          "detail": "Un detalle verdadero y amable. Una muestra gratis. Un siguiente paso claro. Practique diciéndolo en voz alta."
+        },
+        {
+          "title": "Cinco por día durante diez días",
+          "detail": "Visite o llame a cinco lugares por día en los horarios permitidos. Vuelva donde los que no contestaron, pare con quien le diga que no y lleve tres cuentas."
+        }
+      ],
+      "audio_seconds": 870,
+      "lesson_text_chars": 11808,
+      "page": "es-CO/ep09/",
+      "audio": "es-CO/ep09/ep09-es-CO.mp3",
+      "transcript": "es-CO/ep09/ep09-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep09/ep09-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep09/ep09-es-CO-summary.png",
+      "cover": "es-CO/ep09/ep09-es-CO-cover.png",
+      "lesson_text": "es-CO/ep09/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep09-pt-BR",
+      "episode": 9,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Abordar desconhecidos com honestidade",
+      "goal": "Chegar em quem ainda não conhece você, uma pessoa de cada vez, com honestidade. Montar uma lista à mão, dar primeiro, voltar com gentileza e contar.",
+      "scripture": [
+        "Lucas 10:5",
+        "Colossenses 4:6",
+        "Provérbios 25:17"
+      ],
+      "actions": [
+        {
+          "title": "Cinquenta negócios numa folha",
+          "detail": "Escreva exatamente quem você quer alcançar. Anote cinquenta negócios com o telefone público, o melhor horário para visitar e uma coisa verdadeira que você reparou."
+        },
+        {
+          "title": "Escreva suas três frases",
+          "detail": "Um detalhe verdadeiro e gentil. Uma amostra grátis. Um próximo passo claro. Treine falando em voz alta."
+        },
+        {
+          "title": "Cinco por dia durante dez dias",
+          "detail": "Visite ou ligue para cinco lugares por dia. Volte em quem não respondeu, pare com quem disser não e faça três contas."
+        }
+      ],
+      "audio_seconds": 943,
+      "lesson_text_chars": 11412,
+      "page": "pt-BR/ep09/",
+      "audio": "pt-BR/ep09/ep09-pt-BR.mp3",
+      "transcript": "pt-BR/ep09/ep09-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep09/ep09-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep09/ep09-pt-BR-summary.png",
+      "cover": "pt-BR/ep09/ep09-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep09/lesson.txt"
+    },
+    "en": {
+      "id": "ep09-en",
+      "episode": 9,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Talking to Strangers, Honestly",
+      "goal": "Reach people who do not know you yet, one at a time, honestly. Build a list by hand, give value first, follow up kindly, and count.",
+      "scripture": [
+        "Luke 10:5",
+        "Colossians 4:6",
+        "Proverbs 25:17"
+      ],
+      "actions": [
+        {
+          "title": "Fifty businesses on one page",
+          "detail": "Write exactly who you want to reach. List fifty businesses with their public phone, best time to visit, and one true thing you noticed."
+        },
+        {
+          "title": "Write your three sentences",
+          "detail": "One true, kind detail. One free sample. One clear next step. Practice saying it out loud."
+        },
+        {
+          "title": "Five a day for ten days",
+          "detail": "Visit or call five places a day at allowed hours. Follow up with those who did not answer, stop with anyone who says no, and keep three counts."
+        }
+      ],
+      "audio_seconds": 718,
+      "lesson_text_chars": 10835,
+      "page": "en/ep09/",
+      "audio": "en/ep09/ep09-en.mp3",
+      "transcript": "en/ep09/ep09-en-transcript.pdf",
+      "summary_pdf": "en/ep09/ep09-en-summary.pdf",
+      "summary_png": "en/ep09/ep09-en-summary.png",
+      "cover": "en/ep09/ep09-en-cover.png",
+      "lesson_text": "en/ep09/lesson.txt"
+    }
+  },
+  "10": {
+    "es-CO": {
+      "id": "ep10-es-CO",
+      "episode": 10,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Publicidad pagada: empiece pequeño y cuente todo",
+      "goal": "Usar anuncios pagados con muy poquita plata y sin riesgo grande: contar todo, nunca pedir prestado, hacer anuncios con tres partes claras, probar pequeño y seguir al ganador.",
+      "scripture": [
+        "Proverbios 27:23",
+        "Proverbios 22:7",
+        "Proverbios 21:5"
+      ],
+      "actions": [
+        {
+          "title": "Haga una hoja para contar",
+          "detail": "Cinco columnas: fecha, plata gastada, personas que escribieron, personas que compraron, ganancia. Escriba su plata para aprender del mes. No pida prestado."
+        },
+        {
+          "title": "Escriba su regla para parar",
+          "detail": "Escriba la ganancia del primer mes de un cliente nuevo y dos veces ese número. Escriba su plata para aprender. Encierre el número más pequeño."
+        },
+        {
+          "title": "Escriba dos anuncios",
+          "detail": "Con las tres partes. Uno empieza con un grupo y un lugar; el otro, con una pregunta de sí. Pregúnteles a tres clientes cuál los haría detenerse."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 12309,
+      "page": "es-CO/ep10/",
+      "transcript": "es-CO/ep10/ep10-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep10/ep10-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep10/ep10-es-CO-summary.png",
+      "cover": "es-CO/ep10/ep10-es-CO-cover.png",
+      "lesson_text": "es-CO/ep10/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep10-pt-BR",
+      "episode": 10,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Anúncios pagos: comece pequeno e conte tudo",
+      "goal": "Usar anúncios pagos com muito pouco dinheiro e sem risco grande: contar tudo, nunca pegar empréstimo, fazer anúncios com três partes claras, testar pequeno e seguir o vencedor.",
+      "scripture": [
+        "Provérbios 27:23",
+        "Provérbios 22:7",
+        "Provérbios 21:5"
+      ],
+      "actions": [
+        {
+          "title": "Faça uma página para contar",
+          "detail": "Cinco colunas: data, dinheiro gasto, pessoas que mandaram mensagem, pessoas que compraram, lucro. Escreva o seu dinheiro para aprender do mês. Não pegue empréstimo."
+        },
+        {
+          "title": "Escreva a sua regra para parar",
+          "detail": "Escreva o lucro do primeiro mês de um cliente novo e duas vezes esse número. Escreva o seu dinheiro para aprender. Faça um círculo no número menor."
+        },
+        {
+          "title": "Escreva dois anúncios",
+          "detail": "Com as três partes. Um começa com um grupo e um lugar; o outro, com uma pergunta de sim. Pergunte a três clientes qual faria eles pararem."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 12096,
+      "page": "pt-BR/ep10/",
+      "transcript": "pt-BR/ep10/ep10-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep10/ep10-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep10/ep10-pt-BR-summary.png",
+      "cover": "pt-BR/ep10/ep10-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep10/lesson.txt"
+    },
+    "en": {
+      "id": "ep10-en",
+      "episode": 10,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Paid Ads: Start Small and Count Everything",
+      "goal": "Use paid ads safely with very little money: count everything, never borrow, make ads with three clear parts, test small, and follow the winner.",
+      "scripture": [
+        "Proverbs 27:23",
+        "Proverbs 22:7",
+        "Proverbs 21:5"
+      ],
+      "actions": [
+        {
+          "title": "Make a counting page",
+          "detail": "Five columns: date, money spent, people who wrote, people who bought, profit. Write your learning money for the month. Do not borrow."
+        },
+        {
+          "title": "Write your stop rule",
+          "detail": "Write the first-month profit from one new customer, then two times that. Write your learning money. Circle the smaller number."
+        },
+        {
+          "title": "Write two ads",
+          "detail": "All three parts. Start one with a group and a place, the other with a yes question. Ask three customers which would make them stop."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11000,
+      "page": "en/ep10/",
+      "transcript": "en/ep10/ep10-en-transcript.pdf",
+      "summary_pdf": "en/ep10/ep10-en-summary.pdf",
+      "summary_png": "en/ep10/ep10-en-summary.png",
+      "cover": "en/ep10/ep10-en-cover.png",
+      "lesson_text": "en/ep10/lesson.txt"
+    }
+  },
+  "11": {
+    "es-CO": {
+      "id": "ep11-es-CO",
+      "episode": 11,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Referidos: cuando sus clientes le traen clientes",
+      "goal": "Dar tanto valor que sus clientes quieran contarles a sus amigos, y después pedir referidos como quien hace una oferta.",
+      "scripture": [
+        "Mateo 5:41",
+        "Lucas 16:10",
+        "Proverbios 27:2"
+      ],
+      "actions": [
+        {
+          "title": "Cuente su balde",
+          "detail": "Escriba cuántos clientes nuevos llegaron por referidos el mes pasado y cuántos dejaron de comprar. ¿Cuál número es más grande?"
+        },
+        {
+          "title": "Escoja una manera de dar más",
+          "detail": "Prometa menos y entregue más, mande un mensaje en los primeros dos días o arregle la queja más común. Escriba qué va a hacer."
+        },
+        {
+          "title": "Haga una tarjeta de regalo",
+          "detail": "Escriba qué recibe el amigo, qué recibe su cliente y una fecha de vencimiento en dos semanas. Désela a cada cliente que compre esta semana."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 12051,
+      "page": "es-CO/ep11/",
+      "transcript": "es-CO/ep11/ep11-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep11/ep11-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep11/ep11-es-CO-summary.png",
+      "cover": "es-CO/ep11/ep11-es-CO-cover.png",
+      "lesson_text": "es-CO/ep11/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep11-pt-BR",
+      "episode": 11,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Indicações: quando os clientes trazem clientes",
+      "goal": "Dar tanto valor que os seus clientes queiram contar para os amigos, e depois pedir indicações do jeito que se faz uma oferta.",
+      "scripture": [
+        "Mateus 5:41",
+        "Lucas 16:10",
+        "Provérbios 27:2"
+      ],
+      "actions": [
+        {
+          "title": "Conte o seu balde",
+          "detail": "Escreva quantos clientes novos vieram por indicação no mês passado e quantos pararam de comprar. Qual número é maior?"
+        },
+        {
+          "title": "Escolha um jeito de dar mais",
+          "detail": "Prometa menos e entregue mais, mande uma mensagem nos primeiros dois dias ou resolva a reclamação mais comum. Escreva o que vai fazer."
+        },
+        {
+          "title": "Faça um cartão de presente",
+          "detail": "Escreva o que o amigo ganha, o que o seu cliente ganha e uma validade de duas semanas. Entregue um para cada cliente que comprar esta semana."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11728,
+      "page": "pt-BR/ep11/",
+      "transcript": "pt-BR/ep11/ep11-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep11/ep11-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep11/ep11-pt-BR-summary.png",
+      "cover": "pt-BR/ep11/ep11-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep11/lesson.txt"
+    },
+    "en": {
+      "id": "ep11-en",
+      "episode": 11,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Referrals: When Customers Bring Customers",
+      "goal": "Give customers so much value that they want to tell their friends, then ask for referrals the way you make an offer.",
+      "scripture": [
+        "Matthew 5:41",
+        "Luke 16:10",
+        "Proverbs 27:2"
+      ],
+      "actions": [
+        {
+          "title": "Count your bucket",
+          "detail": "Write how many new customers came from referrals last month, and how many stopped buying. Which number is bigger?"
+        },
+        {
+          "title": "Pick one way to give more",
+          "detail": "Promise less and deliver more, send a message in the first two days, or fix the most common complaint. Write what you will do."
+        },
+        {
+          "title": "Make a gift card for a friend",
+          "detail": "Write what the friend gets, what your customer gets, and an end date two weeks away. Give one to every customer who buys this week."
+        }
+      ],
+      "audio_seconds": 716,
+      "lesson_text_chars": 11093,
+      "page": "en/ep11/",
+      "audio": "en/ep11/ep11-en.mp3",
+      "transcript": "en/ep11/ep11-en-transcript.pdf",
+      "summary_pdf": "en/ep11/ep11-en-summary.pdf",
+      "summary_png": "en/ep11/ep11-en-summary.png",
+      "cover": "en/ep11/ep11-en-cover.png",
+      "lesson_text": "en/ep11/lesson.txt"
+    }
+  },
+  "12": {
+    "es-CO": {
+      "id": "ep12-es-CO",
+      "episode": 12,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Aliados que ya tienen a sus clientes",
+      "goal": "Encontrar negocios que ya atienden a sus clientes. Hacerles una oferta que los ayude. Pagar justo, solo después de una venta, y empezar pequeño.",
+      "scripture": [
+        "Eclesiastés 4:9-10",
+        "Levítico 19:13",
+        "Proverbios 22:1"
+      ],
+      "actions": [
+        {
+          "title": "Busque quién tiene a sus clientes",
+          "detail": "Responda las tres preguntas y escriba por lo menos diez nombres. Encierre en un círculo los que salgan más de una vez."
+        },
+        {
+          "title": "Haga la cuenta y escriba el trato",
+          "detail": "Escriba su precio, su costo y lo que le queda. Escoja una parte justa para un aliado. Ponga el trato en una hoja: pague solo después de una venta, y esa misma semana."
+        },
+        {
+          "title": "Pregúnteles a tres aliados",
+          "detail": "Visite o llame a sus tres primeros nombres con una oferta corta y una muestra. Pregunte: \"¿Probamos un mes?\""
+        }
+      ],
+      "audio_seconds": 862,
+      "lesson_text_chars": 11646,
+      "page": "es-CO/ep12/",
+      "audio": "es-CO/ep12/ep12-es-CO.mp3",
+      "transcript": "es-CO/ep12/ep12-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep12/ep12-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep12/ep12-es-CO-summary.png",
+      "cover": "es-CO/ep12/ep12-es-CO-cover.png",
+      "lesson_text": "es-CO/ep12/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep12-pt-BR",
+      "episode": 12,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Parceiros que já têm os seus clientes",
+      "goal": "Achar negócios que já atendem os seus clientes. Fazer uma oferta que ajude esses negócios. Pagar com justiça, só depois de uma venda, e começar pequeno.",
+      "scripture": [
+        "Eclesiastes 4:9-10",
+        "Levítico 19:13",
+        "Provérbios 22:1"
+      ],
+      "actions": [
+        {
+          "title": "Descubra quem tem os seus clientes",
+          "detail": "Responda as três perguntas e escreva pelo menos dez nomes. Faça um círculo nos que aparecem mais de uma vez."
+        },
+        {
+          "title": "Faça a conta e escreva o combinado",
+          "detail": "Escreva o preço, o custo e quanto sobra. Escolha uma parte justa para um parceiro. Coloque o combinado numa folha: pague só depois de uma venda, e na mesma semana."
+        },
+        {
+          "title": "Converse com três parceiros",
+          "detail": "Visite ou ligue para os três primeiros nomes com uma oferta curta e uma amostra. Pergunte: \"Vamos testar por um mês?\""
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11504,
+      "page": "pt-BR/ep12/",
+      "transcript": "pt-BR/ep12/ep12-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep12/ep12-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep12/ep12-pt-BR-summary.png",
+      "cover": "pt-BR/ep12/ep12-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep12/lesson.txt"
+    },
+    "en": {
+      "id": "ep12-en",
+      "episode": 12,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Partners Who Already Have Your Customers",
+      "goal": "Find businesses that already serve your customers. Make them an offer that helps them. Pay fairly, only after a sale, and start small.",
+      "scripture": [
+        "Ecclesiastes 4:9-10",
+        "Leviticus 19:13",
+        "Proverbs 22:1"
+      ],
+      "actions": [
+        {
+          "title": "Find who has your customers",
+          "detail": "Answer the three questions and write at least ten names. Circle any name that shows up more than once."
+        },
+        {
+          "title": "Do the math and write the deal",
+          "detail": "Write your price, your cost, and what is left. Pick a fair part for a partner. Put the deal on one page: pay only after a sale, and pay that week."
+        },
+        {
+          "title": "Ask three partners",
+          "detail": "Visit or call your top three names with a short offer and a sample. Ask, \"Can we try it for one month?\""
+        }
+      ],
+      "audio_seconds": 723,
+      "lesson_text_chars": 10937,
+      "page": "en/ep12/",
+      "audio": "en/ep12/ep12-en.mp3",
+      "transcript": "en/ep12/ep12-en-transcript.pdf",
+      "summary_pdf": "en/ep12/ep12-en-summary.pdf",
+      "summary_png": "en/ep12/ep12-en-summary.png",
+      "cover": "en/ep12/ep12-en-cover.png",
+      "lesson_text": "en/ep12/lesson.txt"
+    }
+  },
+  "13": {
+    "es-CO": {
+      "id": "ep13-es-CO",
+      "episode": 13,
+      "module": 3,
+      "module_name": "Clientes potenciales",
+      "title": "Conseguir ayuda y su plan en una hoja",
+      "goal": "Conseguir ayuda cuando el trabajo pesa demasiado, empezar pequeño y seguro, enseñar con una lista sencilla de pasos y poner su plan para conseguir clientes en una sola hoja.",
+      "scripture": [
+        "Éxodo 18:17-18",
+        "2 Timoteo 2:2",
+        "Proverbios 13:11"
+      ],
+      "actions": [
+        {
+          "title": "Escriba una lista de pasos",
+          "detail": "Escoja un trabajo que hace cada semana. Escríbalo en pasos sencillos y pruébelo haciendo el trabajo solo con la lista."
+        },
+        {
+          "title": "Muéstrele a un ayudante",
+          "detail": "Muéstrele el trabajo a una persona usando su lista. Después mire cómo lo hace, y arregle la lista."
+        },
+        {
+          "title": "Llene su plan en una hoja",
+          "detail": "A quién quiere llegar, una manera, un número diario, su lista de pasos y lo que va a contar. Hágalo todos los días esta semana."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11624,
+      "page": "es-CO/ep13/",
+      "transcript": "es-CO/ep13/ep13-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep13/ep13-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep13/ep13-es-CO-summary.png",
+      "cover": "es-CO/ep13/ep13-es-CO-cover.png",
+      "lesson_text": "es-CO/ep13/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep13-pt-BR",
+      "episode": 13,
+      "module": 3,
+      "module_name": "Clientes em potencial",
+      "title": "Conseguir ajuda e o seu plano numa folha",
+      "goal": "Conseguir ajuda quando o trabalho pesa demais, começar pequeno e seguro, ensinar com uma lista simples de passos e colocar o seu plano para achar clientes numa folha só.",
+      "scripture": [
+        "Êxodo 18:17-18",
+        "2 Timóteo 2:2",
+        "Provérbios 13:11"
+      ],
+      "actions": [
+        {
+          "title": "Escreva uma lista de passos",
+          "detail": "Escolha um trabalho que você faz toda semana. Escreva em passos simples e teste fazendo o trabalho só com a lista."
+        },
+        {
+          "title": "Mostre para um ajudante",
+          "detail": "Mostre o trabalho para uma pessoa usando a sua lista. Depois observe a pessoa fazer, e arrume a lista."
+        },
+        {
+          "title": "Preencha o seu plano numa folha",
+          "detail": "Quem você quer alcançar, um jeito, um número por dia, a sua lista de passos e o que você vai contar. Faça todo dia nesta semana."
+        }
+      ],
+      "audio_seconds": 941,
+      "lesson_text_chars": 11449,
+      "page": "pt-BR/ep13/",
+      "audio": "pt-BR/ep13/ep13-pt-BR.mp3",
+      "transcript": "pt-BR/ep13/ep13-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep13/ep13-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep13/ep13-pt-BR-summary.png",
+      "cover": "pt-BR/ep13/ep13-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep13/lesson.txt"
+    },
+    "en": {
+      "id": "ep13-en",
+      "episode": 13,
+      "module": 3,
+      "module_name": "Leads",
+      "title": "Getting Help and Your Plan on One Page",
+      "goal": "Get help when the work is too heavy, start small and safe, teach with a simple checklist, and put your plan for finding customers on one page.",
+      "scripture": [
+        "Exodus 18:17-18",
+        "2 Timothy 2:2",
+        "Proverbs 13:11"
+      ],
+      "actions": [
+        {
+          "title": "Write one checklist",
+          "detail": "Pick one job you do every week. Write it in plain steps, then test it by doing the job using only your list."
+        },
+        {
+          "title": "Show one helper",
+          "detail": "Show one person the job using your list. Then watch them do it, and fix the list."
+        },
+        {
+          "title": "Fill out your one-page plan",
+          "detail": "Who you want to reach, one way, a daily number, your checklist, and what you will count. Do it every day this week."
+        }
+      ],
+      "audio_seconds": 723,
+      "lesson_text_chars": 10713,
+      "page": "en/ep13/",
+      "audio": "en/ep13/ep13-en.mp3",
+      "transcript": "en/ep13/ep13-en-transcript.pdf",
+      "summary_pdf": "en/ep13/ep13-en-summary.pdf",
+      "summary_png": "en/ep13/ep13-en-summary.png",
+      "cover": "en/ep13/ep13-en-cover.png",
+      "lesson_text": "en/ep13/lesson.txt"
+    }
+  },
+  "14": {
+    "es-CO": {
+      "id": "ep14-es-CO",
+      "episode": 14,
+      "module": 4,
+      "module_name": "Modelos de ingresos",
+      "title": "Primeras ofertas que traen clientes",
+      "goal": "Planear qué ofrece primero, después y más adelante. Hacer una primera oferta que traiga clientes nuevos, se pague rápido y diga con honestidad qué es gratis.",
+      "scripture": [
+        "Proverbios 11:25",
+        "Proverbios 21:6"
+      ],
+      "actions": [
+        {
+          "title": "Haga la cuenta del primer mes",
+          "detail": "Escriba cuánto le cuesta conseguir un cliente nuevo y cuánta ganancia le deja en su primer mes. Decida una cantidad pequeña para regalar cada semana."
+        },
+        {
+          "title": "Escoja una oferta de atracción",
+          "detail": "Una probadita o una ñapa. Escríbala en una frase, con el precio y cómo pedir."
+        },
+        {
+          "title": "Dígala en voz alta",
+          "detail": "Léasela a una persona de confianza, con cómo le ayuda a usted a ganar. Pregunte: \"¿Esto es justo?\" Pruébela una semana y cuente lo que vuelve."
+        }
+      ],
+      "audio_seconds": 857,
+      "lesson_text_chars": 11813,
+      "page": "es-CO/ep14/",
+      "audio": "es-CO/ep14/ep14-es-CO.mp3",
+      "transcript": "es-CO/ep14/ep14-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep14/ep14-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep14/ep14-es-CO-summary.png",
+      "cover": "es-CO/ep14/ep14-es-CO-cover.png",
+      "lesson_text": "es-CO/ep14/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep14-pt-BR",
+      "episode": 14,
+      "module": 4,
+      "module_name": "Modelos de receita",
+      "title": "Primeiras ofertas que trazem clientes",
+      "goal": "Planejar o que você oferece primeiro, depois e mais para frente. Fazer uma primeira oferta que traga clientes novos, se pague rápido e diga com honestidade o que é grátis.",
+      "scripture": [
+        "Provérbios 11:25",
+        "Provérbios 21:6"
+      ],
+      "actions": [
+        {
+          "title": "Faça a conta do primeiro mês",
+          "detail": "Escreva quanto custa conseguir um cliente novo e quanto lucro ele deixa no primeiro mês. Defina um valor pequeno para dar a cada semana."
+        },
+        {
+          "title": "Escolha uma oferta de atração",
+          "detail": "Uma prova grátis ou uma ñapa. Escreva em uma frase, com o preço e como pedir."
+        },
+        {
+          "title": "Fale em voz alta",
+          "detail": "Leia para uma pessoa de confiança, incluindo como a oferta ajuda você a ganhar. Pergunte: \"Isso é justo?\" Teste por uma semana e conte o que volta."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11472,
+      "page": "pt-BR/ep14/",
+      "transcript": "pt-BR/ep14/ep14-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep14/ep14-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep14/ep14-pt-BR-summary.png",
+      "cover": "pt-BR/ep14/ep14-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep14/lesson.txt"
+    },
+    "en": {
+      "id": "ep14-en",
+      "episode": 14,
+      "module": 4,
+      "module_name": "Money Models",
+      "title": "First Offers That Bring Customers In",
+      "goal": "Plan what you offer first, next, and later. Make a first offer that brings new customers in, pays for itself fast, and is honest about what is free.",
+      "scripture": [
+        "Proverbs 11:25",
+        "Proverbs 21:6"
+      ],
+      "actions": [
+        {
+          "title": "Do the first-month math",
+          "detail": "Write your cost to get one new customer and the profit she leaves you in her first month. Set a small weekly amount for giving."
+        },
+        {
+          "title": "Pick one attraction offer",
+          "detail": "A free taste or a ñapa. Write it in one sentence, with the price and how to order."
+        },
+        {
+          "title": "Say it out loud",
+          "detail": "Read it to someone you trust, including how it helps you earn. Ask, \"Is this fair?\" Try it for one week and count what comes back."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 10948,
+      "page": "en/ep14/",
+      "transcript": "en/ep14/ep14-en-transcript.pdf",
+      "summary_pdf": "en/ep14/ep14-en-summary.pdf",
+      "summary_png": "en/ep14/ep14-en-summary.png",
+      "cover": "en/ep14/ep14-en-cover.png",
+      "lesson_text": "en/ep14/lesson.txt"
+    }
+  },
+  "15": {
+    "es-CO": {
+      "id": "ep15-es-CO",
+      "episode": 15,
+      "module": 4,
+      "module_name": "Modelos de ingresos",
+      "title": "La siguiente oferta y la oferta después de un no",
+      "goal": "Ofrecer lo siguiente que el cliente de verdad necesita, en el momento justo. Cuando alguien dice que no, ofrecer una opción justa que cambie lo que recibe o cómo paga, nunca el precio de lo mismo.",
+      "scripture": [
+        "Filipenses 2:4",
+        "Levítico 5:7",
+        "2 Corintios 8:12"
+      ],
+      "actions": [
+        {
+          "title": "Anote las siguientes necesidades",
+          "detail": "Escriba las tres necesidades que tiene su cliente después de comprarle. Al lado de cada una, una siguiente oferta que de verdad le ayude."
+        },
+        {
+          "title": "Escriba sus ofertas después de un no",
+          "detail": "Una que cambie lo que recibe, como un tamaño más pequeño, y una que cambie cómo paga, como un plan separe. El mismo precio para lo mismo."
+        },
+        {
+          "title": "Practique en voz alta",
+          "detail": "Con una persona de confianza: quite lo que no se necesita y después dé a escoger entre dos opciones buenas."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11513,
+      "page": "es-CO/ep15/",
+      "transcript": "es-CO/ep15/ep15-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep15/ep15-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep15/ep15-es-CO-summary.png",
+      "cover": "es-CO/ep15/ep15-es-CO-cover.png",
+      "lesson_text": "es-CO/ep15/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep15-pt-BR",
+      "episode": 15,
+      "module": 4,
+      "module_name": "Modelos de receita",
+      "title": "A próxima oferta e a oferta depois de um não",
+      "goal": "Oferecer a próxima coisa que o cliente realmente precisa, na hora certa. Quando alguém diz não, oferecer uma opção justa que mude o que ele recebe ou como paga, nunca o preço da mesma coisa.",
+      "scripture": [
+        "Filipenses 2:4",
+        "Levítico 5:7",
+        "2 Coríntios 8:12"
+      ],
+      "actions": [
+        {
+          "title": "Anote as próximas necessidades",
+          "detail": "Escreva as três próximas necessidades do seu cliente depois que ele compra. Do lado de cada uma, uma próxima oferta que ajude de verdade."
+        },
+        {
+          "title": "Escreva as suas ofertas depois de um não",
+          "detail": "Uma que mude o que a pessoa recebe, como um tamanho menor, e uma que mude como ela paga, em partes enquanto você guarda o produto. O mesmo preço para a mesma coisa."
+        },
+        {
+          "title": "Pratique em voz alta",
+          "detail": "Com uma pessoa de confiança: tire o que não precisa e depois dê uma escolha fácil entre duas opções boas."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11036,
+      "page": "pt-BR/ep15/",
+      "transcript": "pt-BR/ep15/ep15-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep15/ep15-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep15/ep15-pt-BR-summary.png",
+      "cover": "pt-BR/ep15/ep15-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep15/lesson.txt"
+    },
+    "en": {
+      "id": "ep15-en",
+      "episode": 15,
+      "module": 4,
+      "module_name": "Money Models",
+      "title": "The Next Offer and the Offer After a No",
+      "goal": "Offer the next thing a customer truly needs, at the right moment. When someone says no, offer a fair option that changes what she gets or how she pays, never the price of the same thing.",
+      "scripture": [
+        "Philippians 2:4",
+        "Leviticus 5:7",
+        "2 Corinthians 8:12"
+      ],
+      "actions": [
+        {
+          "title": "Map the next needs",
+          "detail": "Write the next three needs your customer has after she buys. Next to each, write a next offer that truly helps."
+        },
+        {
+          "title": "Write your offers after a no",
+          "detail": "One that changes what she gets, like a smaller size, and one that changes how she pays, like paying in parts. Same price for the same thing."
+        },
+        {
+          "title": "Practice out loud",
+          "detail": "With someone you trust: take away what is not needed, then give an easy choice between two good options."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 10572,
+      "page": "en/ep15/",
+      "transcript": "en/ep15/ep15-en-transcript.pdf",
+      "summary_pdf": "en/ep15/ep15-en-summary.pdf",
+      "summary_png": "en/ep15/ep15-en-summary.png",
+      "cover": "en/ep15/ep15-en-cover.png",
+      "lesson_text": "en/ep15/lesson.txt"
+    }
+  },
+  "16": {
+    "es-CO": {
+      "id": "ep16-es-CO",
+      "episode": 16,
+      "module": 4,
+      "module_name": "Modelos de ingresos",
+      "title": "El pedido fijo y el modelo de ingresos completo",
+      "goal": "Agregar un pedido fijo justo, con una salida clara. Después ver todo su modelo de ingresos en una hoja y armarlo una etapa a la vez.",
+      "scripture": [
+        "2 Corintios 9:7",
+        "Salmos 15:4"
+      ],
+      "actions": [
+        {
+          "title": "Encuentre su pedido fijo",
+          "detail": "Escriba una cosa que sus clientes ya le compran una y otra vez y que podría volverse un pedido fijo."
+        },
+        {
+          "title": "Escríbalo en cinco líneas",
+          "detail": "Qué recibe, cuándo llega, cómo paga, cómo hacer una pausa y cómo parar. Mándelo por WhatsApp a tres clientes de confianza y pregúnteles: \"¿Esto es claro y justo?\""
+        },
+        {
+          "title": "Dibuje su modelo de ingresos",
+          "detail": "Escriba sus cuatro ofertas en orden en una hoja. Encierre en un círculo la etapa en la que va a trabajar los próximos tres meses."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11872,
+      "page": "es-CO/ep16/",
+      "transcript": "es-CO/ep16/ep16-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep16/ep16-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep16/ep16-es-CO-summary.png",
+      "cover": "es-CO/ep16/ep16-es-CO-cover.png",
+      "lesson_text": "es-CO/ep16/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep16-pt-BR",
+      "episode": 16,
+      "module": 4,
+      "module_name": "Modelos de receita",
+      "title": "O pedido fixo e o modelo de receita completo",
+      "goal": "Juntar um pedido fixo justo, com uma saída clara. Depois ver todo o seu modelo de receita numa folha e montar uma etapa de cada vez.",
+      "scripture": [
+        "2 Coríntios 9:7",
+        "Salmos 15:4"
+      ],
+      "actions": [
+        {
+          "title": "Ache o seu pedido fixo",
+          "detail": "Escreva uma coisa que seus clientes já compram de novo e de novo e que poderia virar um pedido fixo."
+        },
+        {
+          "title": "Escreva em cinco linhas",
+          "detail": "O que recebe, quando chega, como paga, como pausar e como parar. Mande pelo WhatsApp para três clientes de confiança e pergunte: \"Isto está claro e justo?\""
+        },
+        {
+          "title": "Desenhe o seu modelo de receita",
+          "detail": "Escreva as suas quatro ofertas em ordem numa folha. Faça um círculo na etapa em que você vai trabalhar nos próximos três meses."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11476,
+      "page": "pt-BR/ep16/",
+      "transcript": "pt-BR/ep16/ep16-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep16/ep16-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep16/ep16-pt-BR-summary.png",
+      "cover": "pt-BR/ep16/ep16-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep16/lesson.txt"
+    },
+    "en": {
+      "id": "ep16-en",
+      "episode": 16,
+      "module": 4,
+      "module_name": "Money Models",
+      "title": "Regular Orders and the Whole Money Model",
+      "goal": "Add a fair regular order with a clear way out. Then see your whole money model on one page and build it one stage at a time.",
+      "scripture": [
+        "2 Corinthians 9:7",
+        "Psalm 15:4"
+      ],
+      "actions": [
+        {
+          "title": "Find your regular order",
+          "detail": "Write one thing your customers already buy again and again that could become a regular order."
+        },
+        {
+          "title": "Write it in five lines",
+          "detail": "What they get, when it comes, how they pay, how to pause, and how to stop. Send it by WhatsApp to three customers you trust. Ask, \"Is this clear and fair?\""
+        },
+        {
+          "title": "Draw your money model",
+          "detail": "Write your four offers in order on one page. Circle the one stage you will work on for the next three months."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11068,
+      "page": "en/ep16/",
+      "transcript": "en/ep16/ep16-en-transcript.pdf",
+      "summary_pdf": "en/ep16/ep16-en-summary.pdf",
+      "summary_png": "en/ep16/ep16-en-summary.png",
+      "cover": "en/ep16/ep16-en-cover.png",
+      "lesson_text": "en/ep16/lesson.txt"
+    }
+  },
+  "17": {
+    "es-CO": {
+      "id": "ep17-es-CO",
+      "episode": 17,
+      "module": 5,
+      "module_name": "Crecer y temas avanzados",
+      "title": "Crecer paso a paso",
+      "goal": "Encontrar el paso en el que está su negocio hoy, y la única cosa que debe arreglar ahora. Lo demás, para después.",
+      "scripture": [
+        "Marcos 4:28",
+        "Proverbios 4:25"
+      ],
+      "actions": [
+        {
+          "title": "Encuentre su paso",
+          "detail": "Conteste las cinco preguntas en orden y escriba su paso."
+        },
+        {
+          "title": "Escriba su única cosa",
+          "detail": "Arriba de una hoja, escriba el problema de su paso y la única cosa por hacer, con sus propias palabras. Póngala donde la vea cada mañana."
+        },
+        {
+          "title": "Empiece una lista de \"después\"",
+          "detail": "Escriba cada plan que es de un paso más adelante. Esta semana, pause por lo menos uno."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11487,
+      "page": "es-CO/ep17/",
+      "transcript": "es-CO/ep17/ep17-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep17/ep17-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep17/ep17-es-CO-summary.png",
+      "cover": "es-CO/ep17/ep17-es-CO-cover.png",
+      "lesson_text": "es-CO/ep17/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep17-pt-BR",
+      "episode": 17,
+      "module": 5,
+      "module_name": "Crescer e temas avançados",
+      "title": "Crescer um passo de cada vez",
+      "goal": "Achar o passo em que o seu negócio está hoje, e a única coisa para consertar agora. O resto fica para depois.",
+      "scripture": [
+        "Marcos 4:28",
+        "Provérbios 4:25"
+      ],
+      "actions": [
+        {
+          "title": "Ache o seu passo",
+          "detail": "Responda as cinco perguntas em ordem e escreva o seu passo."
+        },
+        {
+          "title": "Escreva a sua única coisa",
+          "detail": "No alto de uma folha, escreva o problema do seu passo e a única coisa para fazer, com as suas palavras. Coloque onde você vai ver toda manhã."
+        },
+        {
+          "title": "Comece uma lista de \"depois\"",
+          "detail": "Escreva cada plano que é de um passo lá na frente. Pause pelo menos um nesta semana."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11257,
+      "page": "pt-BR/ep17/",
+      "transcript": "pt-BR/ep17/ep17-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep17/ep17-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep17/ep17-pt-BR-summary.png",
+      "cover": "pt-BR/ep17/ep17-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep17/lesson.txt"
+    },
+    "en": {
+      "id": "ep17-en",
+      "episode": 17,
+      "module": 5,
+      "module_name": "Scale and advanced",
+      "title": "Grow One Step at a Time",
+      "goal": "Find the step your business is on now, and the one thing to fix next. Leave the rest for later.",
+      "scripture": [
+        "Mark 4:28",
+        "Proverbs 4:25"
+      ],
+      "actions": [
+        {
+          "title": "Find your step",
+          "detail": "Answer the five questions in order and write down your step."
+        },
+        {
+          "title": "Write your one thing",
+          "detail": "At the top of a page, write your step's problem and the one thing to do, in your own words. Put it where you will see it every morning."
+        },
+        {
+          "title": "Start a \"later\" list",
+          "detail": "Write every plan that belongs to a later step. Pause at least one of them this week."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 10716,
+      "page": "en/ep17/",
+      "transcript": "en/ep17/ep17-en-transcript.pdf",
+      "summary_pdf": "en/ep17/ep17-en-summary.pdf",
+      "summary_png": "en/ep17/ep17-en-summary.png",
+      "cover": "en/ep17/ep17-en-cover.png",
+      "lesson_text": "en/ep17/lesson.txt"
+    }
+  },
+  "18": {
+    "es-CO": {
+      "id": "ep18-es-CO",
+      "episode": 18,
+      "module": 5,
+      "module_name": "Crecer y temas avanzados",
+      "title": "Cinco costumbres para un equipo pequeño",
+      "goal": "Aprender cinco costumbres sencillas que mantienen fuerte a un equipo pequeño: atender bien, revisar una conversación por semana, hablar seguido, planear el lunes y hablar claro sobre el pago.",
+      "scripture": [
+        "1 Pedro 4:10",
+        "Proverbios 15:22",
+        "Salmo 90:12"
+      ],
+      "actions": [
+        {
+          "title": "Haga su primera hora del lunes",
+          "detail": "Mire hacia atrás, mire hacia adelante, escoja lo que más importa, póngalo primero, deje un rato libre y anote la vida real."
+        },
+        {
+          "title": "Pida una nota",
+          "detail": "Después de sus próximos cinco pedidos, mande: \"De uno a cinco, ¿cómo lo atendimos hoy?\" Anote cada respuesta."
+        },
+        {
+          "title": "Lean juntos una conversación",
+          "detail": "Escoja un chat de WhatsApp de esta semana, tape el nombre, léalo con alguien que le ayuda y pónganse de acuerdo en un cambio."
+        }
+      ],
+      "audio_seconds": 887,
+      "lesson_text_chars": 12407,
+      "page": "es-CO/ep18/",
+      "audio": "es-CO/ep18/ep18-es-CO.mp3",
+      "transcript": "es-CO/ep18/ep18-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep18/ep18-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep18/ep18-es-CO-summary.png",
+      "cover": "es-CO/ep18/ep18-es-CO-cover.png",
+      "lesson_text": "es-CO/ep18/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep18-pt-BR",
+      "episode": 18,
+      "module": 5,
+      "module_name": "Crescer e temas avançados",
+      "title": "Cinco costumes para uma equipe pequena",
+      "goal": "Aprender cinco costumes simples que deixam uma equipe pequena forte: atender bem, rever uma conversa por semana, conversar sempre, planejar a segunda-feira e falar claro sobre o pagamento.",
+      "scripture": [
+        "1 Pedro 4:10",
+        "Provérbios 15:22",
+        "Salmo 90:12"
+      ],
+      "actions": [
+        {
+          "title": "Faça a sua primeira hora da segunda-feira",
+          "detail": "Olhe para trás, olhe para frente, escolha o que mais importa, coloque primeiro, deixe tempo livre e anote a vida real."
+        },
+        {
+          "title": "Peça uma nota",
+          "detail": "Depois dos seus próximos cinco pedidos, mande: \"De um a cinco, como foi o nosso atendimento hoje?\" Anote cada resposta."
+        },
+        {
+          "title": "Leiam juntos uma conversa",
+          "detail": "Escolha uma conversa do WhatsApp desta semana, esconda o nome, leia com alguém que ajuda você e combinem uma mudança."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 12346,
+      "page": "pt-BR/ep18/",
+      "transcript": "pt-BR/ep18/ep18-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep18/ep18-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep18/ep18-pt-BR-summary.png",
+      "cover": "pt-BR/ep18/ep18-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep18/lesson.txt"
+    },
+    "en": {
+      "id": "ep18-en",
+      "episode": 18,
+      "module": 5,
+      "module_name": "Scale and advanced",
+      "title": "Five Habits for a Small Team",
+      "goal": "Learn five simple habits that keep a small team strong: serve each customer well, look at one conversation a week, talk often, plan Monday, and be clear about pay.",
+      "scripture": [
+        "1 Peter 4:10",
+        "Proverbs 15:22",
+        "Psalm 90:12"
+      ],
+      "actions": [
+        {
+          "title": "Do your first hour of Monday",
+          "detail": "Look back, look ahead, choose what matters most, put it first, leave open time, and write in real life."
+        },
+        {
+          "title": "Ask for a score",
+          "detail": "After your next five orders, send: \"From one to five, how did we do today?\" Write down every answer."
+        },
+        {
+          "title": "Read one conversation together",
+          "detail": "Pick one WhatsApp chat from this week, hide the name, read it with someone who helps you, and agree on one change."
+        }
+      ],
+      "audio_seconds": 755,
+      "lesson_text_chars": 11248,
+      "page": "en/ep18/",
+      "audio": "en/ep18/ep18-en.mp3",
+      "transcript": "en/ep18/ep18-en-transcript.pdf",
+      "summary_pdf": "en/ep18/ep18-en-summary.pdf",
+      "summary_png": "en/ep18/ep18-en-summary.png",
+      "cover": "en/ep18/ep18-en-cover.png",
+      "lesson_text": "en/ep18/lesson.txt"
+    }
+  },
+  "19": {
+    "es-CO": {
+      "id": "ep19-es-CO",
+      "episode": 19,
+      "module": 5,
+      "module_name": "Crecer y temas avanzados",
+      "title": "Sus mejores clientes, el costo completo y su próximo paso",
+      "goal": "Encontrar a sus mejores clientes, contar todo lo que cuesta un cliente nuevo, ver todo el curso en cinco partes y escoger un próximo paso para esta semana.",
+      "scripture": [
+        "Mateo 7:24",
+        "1 Corintios 3:6"
+      ],
+      "actions": [
+        {
+          "title": "Escriba su próximo paso",
+          "detail": "Escriba su paso arriba de una hoja. Debajo, escriba una cosa de este curso que va a hacer esta semana, y el día."
+        },
+        {
+          "title": "Cuéntele a una persona",
+          "detail": "Cuéntele a alguien de confianza, por WhatsApp si quiere, y pídale que le pregunte el domingo cómo le fue."
+        },
+        {
+          "title": "Encuentre a sus mejores clientes",
+          "detail": "Escriba cinco nombres. Después escriba tres cosas que tienen en común."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11780,
+      "page": "es-CO/ep19/",
+      "transcript": "es-CO/ep19/ep19-es-CO-transcript.pdf",
+      "summary_pdf": "es-CO/ep19/ep19-es-CO-summary.pdf",
+      "summary_png": "es-CO/ep19/ep19-es-CO-summary.png",
+      "cover": "es-CO/ep19/ep19-es-CO-cover.png",
+      "lesson_text": "es-CO/ep19/lesson.txt"
+    },
+    "pt-BR": {
+      "id": "ep19-pt-BR",
+      "episode": 19,
+      "module": 5,
+      "module_name": "Crescer e temas avançados",
+      "title": "Os seus melhores clientes, o custo completo e o seu próximo passo",
+      "goal": "Achar os seus melhores clientes, contar tudo o que custa um cliente novo, ver o curso inteiro em cinco partes e escolher um próximo passo para esta semana.",
+      "scripture": [
+        "Mateus 7:24",
+        "1 Coríntios 3:6"
+      ],
+      "actions": [
+        {
+          "title": "Escreva o seu próximo passo",
+          "detail": "Escreva o seu passo no alto de uma folha. Embaixo, escreva uma coisa deste curso que você vai fazer nesta semana, e o dia."
+        },
+        {
+          "title": "Conte para uma pessoa",
+          "detail": "Conte para alguém de confiança, pelo WhatsApp se quiser, e peça que pergunte no domingo como foi."
+        },
+        {
+          "title": "Ache os seus melhores clientes",
+          "detail": "Escreva cinco nomes. Depois escreva três coisas que eles têm em comum."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 11723,
+      "page": "pt-BR/ep19/",
+      "transcript": "pt-BR/ep19/ep19-pt-BR-transcript.pdf",
+      "summary_pdf": "pt-BR/ep19/ep19-pt-BR-summary.pdf",
+      "summary_png": "pt-BR/ep19/ep19-pt-BR-summary.png",
+      "cover": "pt-BR/ep19/ep19-pt-BR-cover.png",
+      "lesson_text": "pt-BR/ep19/lesson.txt"
+    },
+    "en": {
+      "id": "ep19-en",
+      "episode": 19,
+      "module": 5,
+      "module_name": "Scale and advanced",
+      "title": "Your Best Customers, the Full Cost, and Your Next Step",
+      "goal": "Find your best customers, count the full cost of a new customer, see the whole course in five parts, and choose one next step for this week.",
+      "scripture": [
+        "Matthew 7:24",
+        "1 Corinthians 3:6"
+      ],
+      "actions": [
+        {
+          "title": "Write your one next step",
+          "detail": "Write your step at the top of a sheet. Under it, write one thing from this course you will do this week, and the day."
+        },
+        {
+          "title": "Tell one person",
+          "detail": "Tell someone you trust, by WhatsApp if you like, and ask them to check on you on Sunday."
+        },
+        {
+          "title": "Find your best customers",
+          "detail": "Write down five of them. Then write three things they share."
+        }
+      ],
+      "audio_seconds": null,
+      "lesson_text_chars": 10827,
+      "page": "en/ep19/",
+      "transcript": "en/ep19/ep19-en-transcript.pdf",
+      "summary_pdf": "en/ep19/ep19-en-summary.pdf",
+      "summary_png": "en/ep19/ep19-en-summary.png",
+      "cover": "en/ep19/ep19-en-cover.png",
+      "lesson_text": "en/ep19/lesson.txt"
     }
   }
 }

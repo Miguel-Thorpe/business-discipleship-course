@@ -4,7 +4,7 @@
       "id": "ep01-es-CO",
       "episode": 1,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Haga una oferta que la gente quiera",
       "title": "La Oferta Irresistible y la Ecuación de Valor",
       "goal": "Entender por qué una mejor oferta ayuda más que más publicidad. Escoger gente que ya quiere comprar. Medir su oferta con cuatro partes sencillas.",
       "scripture": [
@@ -43,7 +43,7 @@
       "id": "ep01-pt-BR",
       "episode": 1,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Faça uma oferta que as pessoas queiram",
       "title": "A Oferta Irresistível e a Equação de Valor",
       "goal": "Entender por que uma oferta melhor ajuda mais do que mais propaganda. Escolher gente que já quer comprar. Medir a sua oferta com quatro partes simples.",
       "scripture": [
@@ -82,7 +82,7 @@
       "id": "ep01-en",
       "episode": 1,
       "module": 1,
-      "module_name": "Offers",
+      "module_name": "Make an offer people want",
       "title": "A Better Offer and the Value Equation",
       "goal": "See why a better offer beats louder ads. Pick buyers who already want what you sell. Check your offer with four simple parts.",
       "scripture": [
@@ -123,7 +123,7 @@
       "id": "ep02-es-CO",
       "episode": 2,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Haga una oferta que la gente quiera",
       "title": "Cómo construir la oferta, paso a paso",
       "goal": "Convertir los problemas de su cliente en una oferta clara, en cinco pasos, y ponerle un nombre sencillo.",
       "scripture": [
@@ -159,7 +159,7 @@
       "id": "ep02-pt-BR",
       "episode": 2,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Faça uma oferta que as pessoas queiram",
       "title": "Como construir a oferta, passo a passo",
       "goal": "Transformar os problemas do seu cliente numa oferta clara, em cinco passos, e dar a ela um nome simples.",
       "scripture": [
@@ -195,7 +195,7 @@
       "id": "ep02-en",
       "episode": 2,
       "module": 1,
-      "module_name": "Offers",
+      "module_name": "Make an offer people want",
       "title": "Building the Offer, Step by Step",
       "goal": "Turn your customer's problems into a clear offer, in five steps, and give it a plain name.",
       "scripture": [
@@ -233,7 +233,7 @@
       "id": "ep03-es-CO",
       "episode": 3,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Haga una oferta que la gente quiera",
       "title": "Precio justo, promesas honestas y plazos reales",
       "goal": "Poner un precio justo con valor real, quitarle el riesgo al comprador con una promesa honesta y dar una razón verdadera para decidir ahora.",
       "scripture": [
@@ -269,7 +269,7 @@
       "id": "ep03-pt-BR",
       "episode": 3,
       "module": 1,
-      "module_name": "Ofertas",
+      "module_name": "Faça uma oferta que as pessoas queiram",
       "title": "Preço justo, promessas honestas e prazos de verdade",
       "goal": "Cobrar um preço justo com valor real, tirar o risco do comprador com uma promessa honesta e dar um motivo verdadeiro para decidir agora.",
       "scripture": [
@@ -305,7 +305,7 @@
       "id": "ep03-en",
       "episode": 3,
       "module": 1,
-      "module_name": "Offers",
+      "module_name": "Make an offer people want",
       "title": "Fair Price, Honest Promises, Real Deadlines",
       "goal": "Set a fair price backed by real value, take the risk off the buyer with an honest promise, and give a true reason to decide now.",
       "scripture": [
@@ -635,7 +635,7 @@
       "id": "ep06-en",
       "episode": 6,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Leads and the Four Ways to Be Found",
       "goal": "Know what a lead is. Learn the only four ways people can find you. Grow the one you pick with more, better, and new.",
       "scripture": [
@@ -743,7 +743,7 @@
       "id": "ep07-en",
       "episode": 7,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Lead Magnets: A Free Gift That Brings Buyers",
       "goal": "Make a free gift that solves one small problem, attracts the right people, and makes your offer the easy next step.",
       "scripture": [
@@ -852,7 +852,7 @@
       "id": "ep08-en",
       "episode": 8,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Posting Free Help People Want",
       "goal": "Post short, free, helpful things. Grow a group of people who know you. Ask for the sale without becoming a pest.",
       "scripture": [
@@ -962,7 +962,7 @@
       "id": "ep09-en",
       "episode": 9,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Talking to Strangers, Honestly",
       "goal": "Reach people who do not know you yet, one at a time, honestly. Build a list by hand, give value first, follow up kindly, and count.",
       "scripture": [
@@ -1072,7 +1072,7 @@
       "id": "ep10-en",
       "episode": 10,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Paid Ads: Start Small and Count Everything",
       "goal": "Use paid ads safely with very little money: count everything, never borrow, make ads with three clear parts, test small, and follow the winner.",
       "scripture": [
@@ -1182,7 +1182,7 @@
       "id": "ep11-en",
       "episode": 11,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Referrals: When Customers Bring Customers",
       "goal": "Give customers so much value that they want to tell their friends, then ask for referrals the way you make an offer.",
       "scripture": [
@@ -1292,7 +1292,7 @@
       "id": "ep12-en",
       "episode": 12,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Partners Who Already Have Your Customers",
       "goal": "Find businesses that already serve your customers. Make them an offer that helps them. Pay fairly, only after a sale, and start small.",
       "scripture": [
@@ -1402,7 +1402,7 @@
       "id": "ep13-en",
       "episode": 13,
       "module": 3,
-      "module_name": "Leads",
+      "module_name": "Find more customers",
       "title": "Getting Help and Your Plan on One Page",
       "goal": "Get help when the work is too heavy, start small and safe, teach with a simple checklist, and put your plan for finding customers on one page.",
       "scripture": [
@@ -1510,7 +1510,7 @@
       "id": "ep14-en",
       "episode": 14,
       "module": 4,
-      "module_name": "Money Models",
+      "module_name": "Earn more from each customer",
       "title": "First Offers That Bring Customers In",
       "goal": "Plan what you offer first, next, and later. Make a first offer that brings new customers in, pays for itself fast, and is honest about what is free.",
       "scripture": [
@@ -1619,7 +1619,7 @@
       "id": "ep15-en",
       "episode": 15,
       "module": 4,
-      "module_name": "Money Models",
+      "module_name": "Earn more from each customer",
       "title": "The Next Offer and the Offer After a No",
       "goal": "Offer the next thing a customer truly needs, at the right moment. When someone says no, offer a fair option that changes what she gets or how she pays, never the price of the same thing.",
       "scripture": [
@@ -1727,7 +1727,7 @@
       "id": "ep16-en",
       "episode": 16,
       "module": 4,
-      "module_name": "Money Models",
+      "module_name": "Earn more from each customer",
       "title": "Regular Orders and the Whole Money Model",
       "goal": "Add a fair regular order with a clear way out. Then see your whole money model on one page and build it one stage at a time.",
       "scripture": [

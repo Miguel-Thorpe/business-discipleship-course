@@ -135,28 +135,5 @@
       "summary_png": "en/ep05/ep05-en-summary.png",
       "cover": "en/ep05/ep05-en-cover.png"
     }
-  },
-  "08": {
-    "es-CO": {
-      "title": "Publicar ayuda gratis que la gente quiere",
-      "page": "es-CO/ep08/",
-      "transcript": "es-CO/ep08/ep08-es-CO-transcript.pdf",
-      "summary_pdf": "es-CO/ep08/ep08-es-CO-summary.pdf",
-      "summary_png": "es-CO/ep08/ep08-es-CO-summary.png"
-    },
-    "pt-BR": {
-      "title": "Postar ajuda grátis que as pessoas querem",
-      "page": "pt-BR/ep08/",
-      "transcript": "pt-BR/ep08/ep08-pt-BR-transcript.pdf",
-      "summary_pdf": "pt-BR/ep08/ep08-pt-BR-summary.pdf",
-      "summary_png": "pt-BR/ep08/ep08-pt-BR-summary.png"
-    },
-    "en": {
-      "title": "Posting Free Help People Want",
-      "page": "en/ep08/",
-      "transcript": "en/ep08/ep08-en-transcript.pdf",
-      "summary_pdf": "en/ep08/ep08-en-summary.pdf",
-      "summary_png": "en/ep08/ep08-en-summary.png"
-    }
   }
 }
